@@ -8,7 +8,7 @@ Two random qubits with no connection vs. two entangled qubits, simulated in Qisk
 Each experiment is measured 1,000 times.
 
 - **Independent qubits:** all four outcomes (00, 01, 10, 11), about 25% each.
-- **Entangled qubits:** only 00 and 11. Each qubit is random on its own, but the two always match.
+- **Entangled qubits:** only 00 and 11. Each qubit is random on its own, but the two always end up matching.
 
 ## Run it
 
